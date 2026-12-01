@@ -32,9 +32,9 @@ For full details on data preprocessing, feature scaling, model evaluation, and c
 
 ## 📊 Workflow & Model Highlights
 
-* **Data Cleaning & Imputation:** Replaces biologically impossible zero values in clinical measurements (such as `Glucose`, `BloodPressure`, `SkinThickness`, `Insulin`, and `BMI`) with `NaN` and imputes missing entries using feature medians[cite: 20].
-* **Feature Scaling:** Applies `StandardScaler` so features with different numerical ranges contribute fairly during model training and inference[cite: 20].
-* **Multi-Model Benchmarking:** Compares **Logistic Regression**, **Random Forest**, and **XGBoost** using AUROC and accuracy metrics, exporting the trained model (`diabetes_model.pkl`) and scaler (`scaler.pkl`) for deployment[cite: 20].
+* **Data Cleaning & Imputation:** Replaces biologically impossible zero values in clinical measurements (such as `Glucose`, `BloodPressure`, `SkinThickness`, `Insulin`, and `BMI`) with `NaN` and imputes missing entries using feature medians].
+* **Feature Scaling:** Applies `StandardScaler` so features with different numerical ranges contribute fairly during model training and inference.
+* **Multi-Model Benchmarking:** Compares **Logistic Regression**, **Random Forest**, and **XGBoost** using AUROC and accuracy metrics, exporting the trained model (`diabetes_model.pkl`) and scaler (`scaler.pkl`) for deployment.
 * **Interactive Clinical Dashboard:** Features one-click patient presets (*Healthy Baseline*, *Borderline / Pre-Diabetic*, *High-Risk Profile*), sidebar sliders, color-coded vital cards, and risk probability feedback.
 
 ---
