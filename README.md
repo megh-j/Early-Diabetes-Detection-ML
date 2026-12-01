@@ -59,9 +59,9 @@ For full details on data preprocessing, feature scaling, model evaluation, and c
 | Category | Tools & Libraries |
 | :--- | :--- |
 | **Language** | Python 3 |
-| **Machine Learning** | Scikit-Learn (Logistic Regression, Random Forest), XGBoost, Joblib[cite: 20] |
-| **Data & Visualization** | Pandas, NumPy, Matplotlib, Seaborn[cite: 20] |
-| **Web Interface** | Streamlit (Custom CSS)[cite: 20] |
+| **Machine Learning** | Scikit-Learn (Logistic Regression, Random Forest), XGBoost, Joblib |
+| **Data & Visualization** | Pandas, NumPy, Matplotlib, Seaborn |
+| **Web Interface** | Streamlit (Custom CSS) |
 
 ---
 
