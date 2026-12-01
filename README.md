@@ -104,7 +104,7 @@ Early-Diabetes-Detection-ML/
 
 ---
 
-## 👩‍🔬 Author
+## 👩🏽‍🔬 Author
 
 **Meghna Jagadeep**  
 B.Tech Biotechnology — Vellore Institute of Technology (VIT), Vellore  
