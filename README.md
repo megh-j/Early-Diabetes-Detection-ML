@@ -13,7 +13,7 @@
 
 ---
 
-## 📌 Overview
+##  Overview
 
 Early identification of diabetes and pre-diabetic risk helps clinicians intervene sooner and reduce long-term metabolic and microvascular complications. This project builds a supervised machine learning workflow trained on clinical features including glucose, BMI, insulin, age, and family history, and pairs it with an interactive Streamlit dashboard for real time risk assessment and preset patient exploration.
 
@@ -21,16 +21,16 @@ Early identification of diabetes and pre-diabetic risk helps clinicians interven
 
 ---
 
-## 📄 Project Report
+##  Project Report
 
 For full details on data preprocessing, feature scaling, model evaluation, and clinical interpretation, see the project report included in this repository:
 
-👉 **[Read the Project Report (`Diabetes_Report.pdf`)](./ML_Diabetes_Report.pdf)**
+ **[Read the Project Report (`Diabetes_Report.pdf`)](./ML_Diabetes_Report.pdf)**
 
 
 ---
 
-## 📊 Workflow & Model Highlights
+##  Workflow & Model Highlights
 
 * **Data Cleaning & Imputation:** Replaces biologically impossible zero values in clinical measurements (such as `Glucose`, `BloodPressure`, `SkinThickness`, `Insulin`, and `BMI`) with `NaN` and imputes missing entries using feature medians].
 * **Feature Scaling:** Applies `StandardScaler` so features with different numerical ranges contribute fairly during model training and inference.
@@ -39,7 +39,7 @@ For full details on data preprocessing, feature scaling, model evaluation, and c
 
 ---
 
-## 🩺 Clinical Features Analyzed
+##  Clinical Features Analyzed
 
 | Feature | Clinical Meaning | Reference Context |
 | :--- | :--- | :--- |
@@ -54,7 +54,7 @@ For full details on data preprocessing, feature scaling, model evaluation, and c
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Category | Tools & Libraries |
 | :--- | :--- |
@@ -65,7 +65,7 @@ For full details on data preprocessing, feature scaling, model evaluation, and c
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```text
 Early-Diabetes-Detection-ML/
@@ -79,7 +79,7 @@ Early-Diabetes-Detection-ML/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. **Clone the repository**
    ```bash
@@ -109,4 +109,4 @@ Early-Diabetes-Detection-ML/
 **Meghna Jagadeep**  
 B.Tech Biotechnology 
 Vellore Institute of Technology (VIT), Vellore  
-📫 [Email](mailto:meghnajag24@gmail.com) • [GitHub](https://github.com/megh-j)
+ [Email](mailto:meghnajag24@gmail.com) • [GitHub](https://github.com/megh-j)
